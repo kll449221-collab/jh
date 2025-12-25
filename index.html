@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Made by a developer/Basm Al-Mutairi © 2025</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      min-height: 100vh;
+      background: url('background.jpg') center/cover no-repeat fixed;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+      backdrop-filter: blur(2px);
+    }
+
+    .glass {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      padding: 28px;
+      border-radius: 20px;
+      background: rgba(20,20,20,0.55);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+      text-align: center;
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(255,255,255,0.2);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 8px 0 4px;
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    .bio {
+      font-size: 14px;
+      color: #ddd;
+      margin-bottom: 22px;
+      line-height: 1.6;
+    }
+
+    .links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px; /* ترتيب وتباعد متساوي */
+      margin-bottom: 18px;
+    }
+
+    .icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255,255,255,0.10);
+      text-decoration: none;
+      transition: 0.25s;
+    }
+
+    .icon img{
+      width: 22px;
+      height: 22px;
+      filter: invert(1);
+    }
+
+    .icon:hover {
+      background: rgba(255,255,255,0.18);
+      transform: translateY(-3px);
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.1);
+      padding: 8px 12px;
+      border-radius: 14px;
+      font-size: 13px;
+      color:  #eee;
+      margin-bottom: 18px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      background: #4ade80;
+      border-radius: 50%;
+    }
+
+    footer {
+      font-size: 11px;
+      color: #aaa;
+      margin-top: 10px;
+    }
+    /* نجوم متحركة */
+    .stars, .stars2, .stars3 {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-repeat: repeat;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .stars {
+      background-image: radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+                        radial-gradient(2px 2px at 200px 150px, #fff, transparent),
+                        radial-gradient(1px 1px at 400px 80px, #fff, transparent);
+      animation: moveStars 120s linear infinite;
+      opacity: .4;
+    }
+
+    .stars2 {
+      background-image: radial-gradient(1px 1px at 50px 100px, #fff, transparent),
+                        radial-gradient(1px 1px at 300px 250px, #fff, transparent);
+      animation: moveStars 200s linear infinite;
+      opacity: .3;
+    }
+
+    .stars3 {
+      background-image: radial-gradient(1px 1px at 150px 200px, #fff, transparent);
+      animation: moveStars 300s linear infinite;
+      opacity: .2;
+    }
+
+    @keyframes moveStars {
+      from { transform: translateY(0); }
+      to { transform: translateY(-2000px); }
+    }
+
+  </style>
+</head>
+<body>
+  <!-- شاشة ترحيب -->
+  <div id="welcome" style="position:fixed;inset:0;z-index:9999;background:radial-gradient(circle at top,#111,#000);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;cursor:pointer;">
+    <h1 style="font-size:32px;margin-bottom:10px;">أهلاً بك 👋</h1>
+    <p style="color:#aaa;margin-bottom:30px;">اضغط أي مكان للدخول</p>
+    <span style="font-size:14px;opacity:.6;">Welcome to my space</span>
+  </div>
+
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+
+  <div class="glass">
+    <img src="avatar.jpg" class="avatar" />
+    <h1>Basm Al-Mutairi</h1>
+    <div class="bio">Aviation Engineer. Passionate about aircraft systems, technology, and innovation.</div>
+
+    <div class="status">
+      <span class="dot"></span>
+      online
+    </div>
+
+                <!-- الترتيب: Instagram ثم Snapchat ثم Discord -->
+    <div class="links">
+      <a class="icon" href="https://instagram.com/username" target="_blank" aria-label="Instagram">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/instagram.svg" alt="Instagram" />
+      </a>
+      <a class="icon" href="https://snapchat.com/add/bbb_9696" target="_blank" aria-label="Snapchat">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/snapchat.svg" alt="Snapchat" />
+      </a>
+      <a class="icon" href="https://discord.gg/invite" target="_blank" aria-label="Discord">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/discord.svg" alt="Discord" />
+      </a>
+    </div>
+
+    <footer>Made by a developer/Basm Al-Mutairi © 2025</footer>
+  </div>
+  <script>
+    const welcome = document.getElementById('welcome');
+    welcome.addEventListener('click', () => {
+      welcome.style.opacity = '0';
+      welcome.style.transition = '0.6s ease';
+      setTimeout(() => welcome.remove(), 600);
+    });
+  </script>
+</body>
+</html>
